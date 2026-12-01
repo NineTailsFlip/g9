@@ -15,6 +15,12 @@
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules">
 
+        <!-- G9 updates from its GitHub releases through the phone's Settings → Updates
+             (nine-core's NineUpdates), not by itself. -->
+        <meta-data
+            android:name="nine.update.repo"
+            android:value="NineTailsFlip/g9" />
+
         <!-- The launcher entry: every photo and video, newest first. Also the phone's "gallery"
              for apps that ask Android to open one. -->
         <activity

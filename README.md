@@ -23,13 +23,13 @@ P9, M9): one column on black, a numbered `*` menu and a hint bar. It is a sister
 - Nothing is deleted outright: items go to Android's trash for 30 days, and Android asks every
   time. Restore from the trash, or delete for good.
 - Opens photos and videos other apps hand over, and registers as the phone's gallery.
-- Updates from GitHub Releases.
+- Updates from GitHub Releases through the phone's Settings → Updates.
 
 ## Installation
 
 Download the APK from [Releases](https://github.com/NineTailsFlip/g9/releases/latest) and
-install it. After that G9 checks for a new release once a day and offers it; Android asks you to
-confirm each update. Settings → Updates turns the check off or runs it now.
+install it. After that, new releases come through the phone's Settings → Updates, which updates
+every Nine app from one place; G9 itself doesn't check for updates.
 
 ## Usage
 
@@ -66,7 +66,7 @@ Releases are built by GitHub Actions from a `v<versionName>` tag — see
 | Path | What's there |
 |---|---|
 | `app/` | G9 itself (`dev.g9`): the list (`BrowseActivity`), folders, the full-screen viewer, sharing and the trash (`Actions`) |
-| `nine-core/` | Git submodule: [nine-core](https://github.com/NineTailsFlip/nine-core) — the Nine suite's `core/`, the gallery `kit/` shared with TG9, and `update/`. After a change there: `git -C nine-core pull` and commit the pointer |
+| `nine-core/` | Git submodule: [nine-core](https://github.com/NineTailsFlip/nine-core) — the Nine suite's `core/`, the gallery `kit/` shared with TG9, and `update/` (the look chosen in the phone's first-time setup). After a change there: `git -C nine-core pull` and commit the pointer |
 
 ## Requirements and limitations
 
